@@ -1,0 +1,10 @@
+import { applyMiddleware, createStore } from "redux";
+import combineReducers from "./Reducer/Combine"
+import { thunk } from "redux-thunk";
+
+
+
+
+    const myStore = createStore(combineReducers, applyMiddleware(thunk))
+
+    export default myStore
